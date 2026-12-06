@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>URBAN – Tienda de ropa en línea</title>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="w nb">
+      <span class="lg">URBAN</span>
+      <nav aria-label="Páginas">
+        <a href="#sistema" id="n-sistema">El sistema</a>
+        <a href="#marca" id="n-marca">La marca</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sistema">
+      <div class="w s" style="padding-top:clamp(36px,6vw,72px)">
+        <div class="g g2" style="align-items:center;gap:clamp(24px,5vw,56px)">
+          <div>
+            <p class="k">EL SISTEMA</p>
+            <h1>COMPRA EN POCOS PASOS. SIN CUENTA.</h1>
+            <p class="m" style="font-size:19px;margin:24px 0 32px">Una tienda de escritorio para explorar, filtrar por talla y color, y pagar como invitado en cinco pantallas.</p>
+            <button class="btn pr" type="button" data-go="recorrido">Recorre las pantallas</button>
+            <button class="btn" type="button" data-go="video">Ver el video</button>
+          </div>
+          <img class="shot" src="img/home.jpg" alt="Pantalla de inicio de URBAN con catálogo, filtros y resumen de compra">
+        </div>
+      </div>
+
+      <div class="w s">
+        <p class="k">QUÉ PUEDES HACER</p>
+        <h2>TODO LO QUE NECESITAS PARA COMPRAR</h2>
+        <div class="g g4">
+          <div class="c">
+            <h3>Búsqueda a la mano</h3>
+            <p class="m">Escribe el nombre de una prenda o navega por Hombre, Mujer, Niños y Accesorios. Combina filtros de talla y color y el catálogo se actualiza al instante.</p>
+          </div>
+          <div class="c">
+            <h3>Compra como invitado</h3>
+            <p class="m">Sin registro ni correo de confirmación. Presiona Continuar como invitado y llegas al pago en dos pantallas.</p>
+          </div>
+          <div class="c">
+            <h3>Resumen y descuentos</h3>
+            <p class="m">Cada prenda aparece al momento con subtotal y envío. Si tienes un código, escríbelo y el descuento se aplica antes de pagar.</p>
+          </div>
+          <div class="c">
+            <h3>Un pago que te guía</h3>
+            <p class="m">Si falta un dato, el campo se marca en rojo y te dice qué corregir. Al pagar ves un aviso de procesamiento y tu número de pedido.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w s" id="recorrido">
+        <p class="k">RECORRIDO</p>
+        <h2>PANTALLA POR PANTALLA</h2>
+        <div class="g rec" style="grid-template-columns:260px 1fr;gap:32px">
+          <div class="tabs" id="tabs" role="group" aria-label="Pantallas del sistema"></div>
+          <div>
+            <img class="shot" id="shot" src="img/home.jpg" alt="">
+            <div class="g g2" style="margin-top:16px">
+              <div class="c">
+                <h3>Qué haces</h3>
+                <p class="m" id="haces"></p>
+              </div>
+              <div class="c">
+                <h3>Qué te dice el sistema</h3>
+                <p class="m" id="dice"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w s" id="video">
+        <div class="g g2" style="gap:clamp(24px,5vw,48px);align-items:start">
+          <div>
+            <p class="k">VIDEO</p>
+            <h2>ASÍ FUNCIONA URBAN</h2>
+            <div class="vid-frame">
+              <iframe 
+                src="https://www.youtube.com/embed/WeNZFUYOlzs" 
+                title="Demostración del sistema URBAN" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="m" style="margin-top:12px">Demostración del sistema en Visual Studio, paso a paso.</p>
+          </div>
+
+          <div>
+            <p class="k">TU PRIMERA COMPRA</p>
+            <h2>EN 7 PASOS</h2>
+            <div class="st"><span class="num">1</span><p>Busca una prenda con el buscador o los filtros de talla y color.</p></div>
+            <div class="st"><span class="num">2</span><p>Elige talla y color, y presiona Añadir al carrito.</p></div>
+            <div class="st"><span class="num">3</span><p>Revisa artículos, subtotal y envío; aplica tu código si tienes uno.</p></div>
+            <div class="st"><span class="num">4</span><p>Presiona Continuar como invitado.</p></div>
+            <div class="st"><span class="num">5</span><p>Llena tus datos de envío y presiona Continuar.</p></div>
+            <div class="st"><span class="num">6</span><p>Captura tu tarjeta, revisa el total y presiona Pagar ahora.</p></div>
+            <div class="st"><span class="num">7</span><p>Anota tu número de pedido y vuelve al inicio.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="w">
+          <p class="k">RESULTADOS DE USABILIDAD</p>
+          <h2>PROBADA POR USUARIOS REALES</h2>
+          <div class="g g3">
+            <div>
+              <p class="n">36</p>
+              <p class="m" style="margin-top:8px">evaluadores respondieron la encuesta de usabilidad</p>
+            </div>
+            <div>
+              <p class="n">100%</p>
+              <p class="m" style="margin-top:8px">coincidió en que la confirmación de compra da retroalimentación suficiente</p>
+            </div>
+            <div>
+              <p class="n">5</p>
+              <p class="m" style="margin-top:8px">pantallas para completar una compra como invitado</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w s">
+        <p class="k">PREGUNTAS FRECUENTES</p>
+        <h2>ANTES DE COMPRAR</h2>
+        <div class="g g3">
+          <div class="c">
+            <h3>¿Necesito una cuenta?</h3>
+            <p class="m">No. Continuar como invitado permite comprar sin registrarte.</p>
+          </div>
+          <div class="c">
+            <h3>¿Puedo regresar durante el pago?</h3>
+            <p class="m">En esta versión las pantallas de envío y pago no tienen botón para regresar. Revisa tu resumen antes de continuar.</p>
+          </div>
+          <div class="c">
+            <h3>¿Dónde veo mi número de pedido?</h3>
+            <p class="m">En la pantalla de confirmación, al finalizar la compra. Anótalo antes de volver al inicio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="marca" hidden>
+      <div class="w s" style="padding-top:clamp(36px,6vw,72px)">
+        <p class="k">LA MARCA</p>
+        <h1 style="font-size:clamp(56px,12vw,96px)">URBAN</h1>
+        <p class="m" style="font-size:20px;max-width:640px;margin-top:24px">Tienda de ropa en línea con una interfaz intuitiva, accesible y versátil, para explorar, elegir y comprar prendas con facilidad.</p>
+      </div>
+
+      <div class="w s">
+        <div class="g g2">
+          <div class="c">
+            <h3>Misión</h3>
+            <p class="m">Ofrecer una experiencia de compra fluida y personalizada, donde explorar, seleccionar y adquirir prendas sea sencillo.</p>
+          </div>
+          <div class="c">
+            <h3>Visión</h3>
+            <p class="m">Ser una plataforma de referencia por su usabilidad y su diseño centrado en el usuario, con moda accesible para distintos tipos de clientes.</p>
+          </div>
+        </div>
+        <div class="g g3" style="margin-top:20px">
+          <div class="c">
+            <h3>Intuitiva</h3>
+            <p class="m">Usa elementos que ya conoces, como carrito, filtros y resumen de compra, para que no necesites aprender nada nuevo.</p>
+          </div>
+          <div class="c">
+            <h3>Accesible</h3>
+            <p class="m">Un flujo lineal, controles claros y sin cuenta obligatoria. Comprar no debería exigirte nada extra.</p>
+          </div>
+          <div class="c">
+            <h3>Versátil</h3>
+            <p class="m">Pensada para quien explora con calma y para quien compra con prisa.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w s">
+        <p class="k">COLECCIÓN</p>
+        <h2 style="margin-bottom:12px">OTOÑO/INVIERNO</h2>
+        <p class="m" style="margin-bottom:32px">Básicos urbanos para el día a día. Todas las prendas están disponibles en el sistema.</p>
+        <div class="g g5">
+          <div>
+            <img class="pimg" src="img/hoodie.png" alt="Hoodie Básico">
+            <h3 style="margin-top:12px">Hoodie Básico</h3>
+            <p class="m">$700 · S a XL<br>Gris, Negro, Azul</p>
+          </div>
+          <div>
+            <img class="pimg" src="img/camiseta.png" alt="Camiseta Básica">
+            <h3 style="margin-top:12px">Camiseta Básica</h3>
+            <p class="m">$250 · S a L<br>Blanco, Negro, Gris, Verde</p>
+          </div>
+          <div>
+            <img class="pimg" src="img/jeans.png" alt="Jeans Cargo">
+            <h3 style="margin-top:12px">Jeans Cargo</h3>
+            <p class="m">$600 · M a XL<br>Azul, Negro</p>
+          </div>
+          <div>
+            <img class="pimg" src="img/chaqueta.png" alt="Chaqueta Urbana">
+            <h3 style="margin-top:12px">Chaqueta Urbana</h3>
+            <p class="m">$750 · S a L<br>Negro, Verde, Azul</p>
+          </div>
+          <div>
+            <img class="pimg" src="img/gorra.png" alt="Gorra Urban">
+            <h3 style="margin-top:12px">Gorra Urban</h3>
+            <p class="m">$250 · Talla única<br>Negro, Blanco, Gris</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w s">
+        <p class="k">DETRÁS DEL DISEÑO</p>
+        <h2>DISEÑADA CON USUARIOS</h2>
+        <div class="g g4">
+          <div class="c">
+            <h3>1 · Análisis</h3>
+            <p class="m">Comparamos H&amp;M, Zara y Pull &amp; Bear y definimos dos perfiles: el Comprador Frecuente y el Explorador Casual.</p>
+          </div>
+          <div class="c">
+            <h3>2 · Diseño</h3>
+            <p class="m">Mapa del sistema, prototipos en papel y reglas de diseño para mantener la coherencia entre pantallas.</p>
+          </div>
+          <div class="c">
+            <h3>3 · Implementación</h3>
+            <p class="m">Sistema en Visual Basic con Windows Forms: cinco pantallas, validaciones y registro de pedidos.</p>
+          </div>
+          <div class="c">
+            <h3>4 · Evaluación</h3>
+            <p class="m">Evaluación heurística con tres hallazgos de mejora y una encuesta de usabilidad con 36 respuestas.</p>
+          </div>
+        </div>
+        <div class="c" style="margin-top:20px">
+          <h3>Siguiente versión</h3>
+          <p class="m">Botón para regresar durante el pago, controles uniformes para elegir talla y asterisco en los campos obligatorios.</p>
+        </div>
+      </div>
+
+      <div class="w s">
+        <p class="k">EL EQUIPO</p>
+        <h2>QUIÉNES LO HICIMOS</h2>
+        <div class="g g2">
+          <div class="c">
+            <h3>Ortega Guardado Santiago</h3>
+            <p class="m">Integrante del equipo<br>Facultad de Informática, UAQ</p>
+          </div>
+          <div class="c">
+            <h3>Martinez Rodas Francisco Emiliano</h3>
+            <p class="m">Integrante del equipo<br>Facultad de Informática, UAQ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="w">URBAN · Proyecto de Diseño de interfaces de software · Facultad de Informática, Universidad Autónoma de Querétaro</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
